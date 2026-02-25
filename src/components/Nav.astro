@@ -1,0 +1,113 @@
+---
+---
+
+<nav class="nav">
+  <div class="container nav__inner">
+    <a href="/" class="nav__logo" aria-label="Andrew Gorang home">
+      <span class="nav__logo-mark">AG</span>
+    </a>
+
+    <ul class="nav__links" role="list">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <a href="#contact" class="nav__cta">
+      Let's talk
+    </a>
+  </div>
+</nav>
+
+<style>
+  .nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    padding-block: 1.25rem;
+    transition: background 0.3s, backdrop-filter 0.3s;
+  }
+
+  .nav.scrolled {
+    background: rgba(13, 13, 13, 0.85);
+    backdrop-filter: blur(12px);
+  }
+
+  .nav__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+  }
+
+  .nav__logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .nav__logo-mark {
+    font-family: var(--ff-display);
+    font-weight: 800;
+    font-size: 1.5rem;
+    color: var(--clr-white);
+    background: var(--clr-coral);
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: var(--radius-sm);
+    display: grid;
+    place-items: center;
+    letter-spacing: -0.04em;
+  }
+
+  .nav__links {
+    list-style: none;
+    display: flex;
+    gap: 2.5rem;
+  }
+
+  .nav__links a {
+    font-family: var(--ff-display);
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--clr-white);
+    opacity: 0.8;
+    transition: opacity 0.2s;
+  }
+
+  .nav__links a:hover {
+    opacity: 1;
+  }
+
+  .nav__cta {
+    font-family: var(--ff-display);
+    font-weight: 700;
+    font-size: 0.9rem;
+    padding: 0.6rem 1.4rem;
+    background: var(--clr-citron);
+    color: var(--clr-ink);
+    border-radius: var(--radius-pill);
+    transition: transform 0.2s, box-shadow 0.2s;
+    white-space: nowrap;
+  }
+
+  .nav__cta:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(245, 230, 66, 0.4);
+  }
+
+  @media (max-width: 700px) {
+    .nav__links {
+      display: none;
+    }
+  }
+</style>
+
+<script>
+  const nav = document.querySelector('.nav');
+  window.addEventListener('scroll', () => {
+    nav?.classList.toggle('scrolled', window.scrollY > 40);
+  });
+</script>

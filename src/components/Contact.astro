@@ -1,0 +1,461 @@
+---
+---
+
+<section class="contact" id="contact">
+  <!-- Decorative blob -->
+  <div class="contact__blob" aria-hidden="true"></div>
+
+  <div class="container contact__inner">
+    <!-- Left: Info -->
+    <div class="contact__info">
+      <div class="contact__eyebrow">Get in touch</div>
+      <h2 class="contact__title">
+        Ready to build<br/>
+        something<br/>
+        <span class="contact__title-accent">remarkable?</span>
+      </h2>
+
+      <p class="contact__desc">
+        Whether you have a concrete project in mind or just an idea you'd like
+        to explore, I'd love to hear from you. Let's turn it into reality.
+      </p>
+
+      <ul class="contact__channels" role="list">
+        <li class="contact__channel">
+          <div class="contact__channel-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M22 6l-10 7L2 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div>
+            <span class="contact__channel-label">Email</span>
+            <a href="mailto:hello@andrewgorang.dev" class="contact__channel-value">hello@andrewgorang.dev</a>
+          </div>
+        </li>
+
+        <li class="contact__channel">
+          <div class="contact__channel-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </div>
+          <div>
+            <span class="contact__channel-label">LinkedIn</span>
+            <a href="https://linkedin.com/in/andrewgorang" class="contact__channel-value" target="_blank" rel="noopener">andrewgorang</a>
+          </div>
+        </li>
+
+        <li class="contact__channel">
+          <div class="contact__channel-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div>
+            <span class="contact__channel-label">GitHub</span>
+            <a href="https://github.com/gorangutang" class="contact__channel-value" target="_blank" rel="noopener">gorangutang</a>
+          </div>
+        </li>
+      </ul>
+
+      <div class="contact__availability">
+        <span class="contact__avail-dot"></span>
+        <span>Currently available for freelance &amp; contract work</span>
+      </div>
+    </div>
+
+    <!-- Right: Form -->
+    <div class="contact__form-wrap">
+      <form class="form" id="contactForm" novalidate>
+        <div class="form__group">
+          <label class="form__label" for="name">Your name</label>
+          <input
+            class="form__input"
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Alex Johnson"
+            required
+            autocomplete="name"
+          />
+        </div>
+
+        <div class="form__group">
+          <label class="form__label" for="email">Email address</label>
+          <input
+            class="form__input"
+            type="email"
+            id="email"
+            name="email"
+            placeholder="alex@company.com"
+            required
+            autocomplete="email"
+          />
+        </div>
+
+        <div class="form__group">
+          <label class="form__label" for="subject">What's this about?</label>
+          <select class="form__input form__select" id="subject" name="subject" required>
+            <option value="" disabled selected>Select a topic</option>
+            <option value="project">New project</option>
+            <option value="consulting">Technical consulting</option>
+            <option value="collaboration">Collaboration</option>
+            <option value="other">Something else</option>
+          </select>
+        </div>
+
+        <div class="form__group">
+          <label class="form__label" for="message">Tell me more</label>
+          <textarea
+            class="form__input form__textarea"
+            id="message"
+            name="message"
+            placeholder="Describe your project, timeline, or just say hi…"
+            rows="5"
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit" class="form__submit">
+          <span class="form__submit-label">Send message</span>
+          <span class="form__submit-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </button>
+
+        <p class="form__note">I typically respond within 24 hours.</p>
+      </form>
+
+      <!-- Success state (hidden) -->
+      <div class="form__success" id="formSuccess" hidden>
+        <div class="form__success-icon">🎉</div>
+        <h3>Message sent!</h3>
+        <p>Thanks for reaching out, I'll be in touch soon.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .contact {
+    position: relative;
+    padding-block: 7rem;
+    background: var(--clr-smoke);
+    overflow: hidden;
+  }
+
+  .contact__blob {
+    position: absolute;
+    width: 700px;
+    height: 700px;
+    background: radial-gradient(ellipse, var(--clr-violet) 0%, transparent 70%);
+    opacity: 0.08;
+    top: -200px;
+    right: -200px;
+    pointer-events: none;
+  }
+
+  .contact__inner {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: start;
+  }
+
+  /* Info column */
+  .contact__eyebrow {
+    font-family: var(--ff-display);
+    font-weight: 700;
+    font-size: 0.8rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--clr-coral);
+    margin-bottom: 1.2rem;
+  }
+
+  .contact__title {
+    font-size: clamp(2rem, 3.5vw, 3.2rem);
+    font-weight: 800;
+    color: var(--clr-ink);
+    line-height: 1.05;
+    margin-bottom: 1.5rem;
+  }
+
+  .contact__title-accent {
+    color: var(--clr-coral);
+  }
+
+  .contact__desc {
+    font-size: 1rem;
+    color: rgba(13, 13, 13, 0.6);
+    line-height: 1.75;
+    max-width: 420px;
+    margin-bottom: 2.5rem;
+  }
+
+  /* Channels */
+  .contact__channels {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1.4rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .contact__channel {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .contact__channel-icon {
+    width: 44px;
+    height: 44px;
+    background: var(--clr-white);
+    border: 1px solid rgba(13, 13, 13, 0.08);
+    border-radius: var(--radius-md);
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    color: var(--clr-ink);
+    transition: background 0.2s, border-color 0.2s;
+  }
+
+  .contact__channel:hover .contact__channel-icon {
+    background: var(--clr-coral);
+    border-color: var(--clr-coral);
+    color: var(--clr-white);
+  }
+
+  .contact__channel-label {
+    display: block;
+    font-family: var(--ff-display);
+    font-weight: 600;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(13, 13, 13, 0.45);
+    margin-bottom: 0.2rem;
+  }
+
+  .contact__channel-value {
+    font-family: var(--ff-display);
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--clr-ink);
+    transition: color 0.2s;
+  }
+
+  .contact__channel-value:hover {
+    color: var(--clr-coral);
+  }
+
+  /* Availability badge */
+  .contact__availability {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-family: var(--ff-display);
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: rgba(13, 13, 13, 0.65);
+    background: rgba(0, 201, 167, 0.1);
+    border: 1px solid rgba(0, 201, 167, 0.3);
+    padding: 0.55rem 1.1rem;
+    border-radius: var(--radius-pill);
+  }
+
+  .contact__avail-dot {
+    width: 8px;
+    height: 8px;
+    background: var(--clr-mint);
+    border-radius: 50%;
+    animation: pulse 2s ease-in-out infinite;
+    flex-shrink: 0;
+  }
+
+  /* Form */
+  .contact__form-wrap {
+    background: var(--clr-white);
+    border-radius: var(--radius-lg);
+    padding: 3rem;
+    border: 1px solid rgba(13, 13, 13, 0.06);
+    box-shadow: 0 4px 40px rgba(13, 13, 13, 0.06);
+  }
+
+  .form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .form__group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .form__label {
+    font-family: var(--ff-display);
+    font-weight: 600;
+    font-size: 0.88rem;
+    color: var(--clr-ink);
+    letter-spacing: 0.02em;
+  }
+
+  .form__input {
+    font-family: var(--ff-body);
+    font-size: 0.97rem;
+    color: var(--clr-ink);
+    background: var(--clr-smoke);
+    border: 2px solid transparent;
+    border-radius: var(--radius-md);
+    padding: 0.85rem 1.1rem;
+    width: 100%;
+    outline: none;
+    transition: border-color 0.2s, background 0.2s;
+    appearance: none;
+  }
+
+  .form__input::placeholder {
+    color: rgba(13, 13, 13, 0.35);
+  }
+
+  .form__input:focus {
+    background: var(--clr-white);
+    border-color: var(--clr-coral);
+  }
+
+  .form__input:valid:not(:placeholder-shown) {
+    border-color: var(--clr-mint);
+  }
+
+  .form__select {
+    cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230D0D0D' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    background-size: 16px;
+    padding-right: 2.5rem;
+  }
+
+  .form__textarea {
+    resize: vertical;
+    min-height: 130px;
+  }
+
+  /* Submit button */
+  .form__submit {
+    font-family: var(--ff-display);
+    font-weight: 700;
+    font-size: 1rem;
+    padding: 1rem 2rem;
+    background: var(--clr-ink);
+    color: var(--clr-white);
+    border: none;
+    border-radius: var(--radius-pill);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.7rem;
+    transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .form__submit::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, var(--clr-coral), var(--clr-violet));
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+
+  .form__submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(13, 13, 13, 0.25);
+  }
+
+  .form__submit:hover::before {
+    opacity: 1;
+  }
+
+  .form__submit-label,
+  .form__submit-icon {
+    position: relative;
+    z-index: 1;
+  }
+
+  .form__note {
+    font-size: 0.82rem;
+    color: rgba(13, 13, 13, 0.45);
+    text-align: center;
+    margin-top: -0.5rem;
+  }
+
+  /* Success */
+  .form__success {
+    text-align: center;
+    padding: 3rem 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .form__success-icon {
+    font-size: 3rem;
+  }
+
+  .form__success h3 {
+    font-size: 1.5rem;
+    color: var(--clr-ink);
+  }
+
+  .form__success p {
+    color: rgba(13, 13, 13, 0.6);
+  }
+
+  /* Responsive */
+  @media (max-width: 900px) {
+    .contact__inner {
+      grid-template-columns: 1fr;
+      gap: 3rem;
+    }
+
+    .contact__form-wrap {
+      padding: 2rem;
+    }
+  }
+</style>
+
+<script>
+  const form = document.getElementById('contactForm') as HTMLFormElement | null;
+  const success = document.getElementById('formSuccess');
+
+  form?.addEventListener('submit', (e) => {
+    e.preventDefault();
+
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
+    }
+
+    // Simulate submission — swap for real API call
+    const btn = form.querySelector('.form__submit') as HTMLButtonElement;
+    btn.disabled = true;
+    btn.querySelector('.form__submit-label')!.textContent = 'Sending…';
+
+    setTimeout(() => {
+      form.hidden = true;
+      if (success) success.hidden = false;
+    }, 1200);
+  });
+</script>
